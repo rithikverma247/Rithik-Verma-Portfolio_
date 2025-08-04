@@ -1,0 +1,27 @@
+[
+  {
+    "image": "mpsedc.png",
+    "name": "Madhya Pradesh State Electronics Development Corporation",
+    "designation": "React JS Developer",
+    "startDate": "March 2024",
+    "endDate": "Present",
+    "description": "Focused on building dynamic and responsive user interfaces using React.js. Developed reusable components, integrated REST APIs, and optimized front-end performance. Worked closely with designers and backend teams to ensure seamless UX."
+  },
+  {
+    "image": "conative.jpg",
+    "name": "Conative IT Solutions",
+    "designation": "Inter Mern Stack Developer",
+    "startDate": "Jan 2023",
+    "endDate": "Feb 2024",
+    "description": "Led the development of scalable applications using the MERN stack. Handled both front-end and back-end tasks, implemented real-time features, and ensured application security and performance. Actively engaged in sprint planning, client communication, and system architecture decisions."
+  },
+  {
+    "image": "MahImg.png",
+    "name": "MAH IT Software & Developement",
+    "designation": "Software Developer",
+    "startDate": "Nov 2022",
+    "endDate": "Jan 2023",
+    "description": "Built and maintained full-stack applications using JavaScript, React.js, and Node.js. Contributed to all stages of the SDLC including design, development, testing, and deployment. Collaborated in agile teams and participated in code reviews."
+  }
+]
+
